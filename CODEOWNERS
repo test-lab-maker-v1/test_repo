@@ -1,0 +1,11 @@
+# Global owner
+* @repo-owner
+
+# Backend folder
+/backend/ @backend-dev
+
+# Frontend folder
+/frontend/ @frontend-dev
+
+# Specific file
+config.yml @security-team
