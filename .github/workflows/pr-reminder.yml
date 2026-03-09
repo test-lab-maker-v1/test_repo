@@ -1,0 +1,14 @@
+name: PR Reminder
+
+on:
+  schedule:
+    - cron: "0 9 * * 1-5"   # Runs every weekday at 9 AM
+  workflow_dispatch:
+
+jobs:
+  list-prs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get open pull requests
+        run: |
+          curl https://api.github.com/repos/${{ github.repository }}/pulls
